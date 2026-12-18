@@ -3,246 +3,277 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AR Tactical FPS — Privacy Policy & Terms | Bydml</title>
+  <title>AR Savaş Arenası (AR Tactical FPS) - Gizlilik Politikası & Hizmet Şartları</title>
   <style>
     :root {
-      --bg: #0b0d12;
-      --card: #131722;
-      --border: rgba(245, 185, 53, 0.35);
+      --bg: #09090b;
+      --card: #121217;
       --gold: #f5b935;
+      --gold-dim: rgba(245, 185, 53, 0.25);
       --text: #e2e8f0;
       --muted: #94a3b8;
+      --danger: #ef4444;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 20px 14px 50px;
+      padding: 20px 14px 60px;
     }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-    }
+    .container { max-width: 860px; margin: 0 auto; }
     header {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid var(--gold-dim);
       border-radius: 14px;
-      padding: 22px;
-      margin-bottom: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
+      padding: 24px 20px;
+      text-align: center;
+      margin-bottom: 20px;
     }
-    .brand h1 { font-size: 22px; color: var(--gold); letter-spacing: 0.5px; }
-    .brand p { font-size: 13px; color: var(--muted); margin-top: 2px; }
-    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn {
-      background: #1e2433;
+    .badge {
+      display: inline-block;
+      background: rgba(245, 185, 53, 0.14);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 24px; color: #fff; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .lang-btn {
+      background: #1c1c24;
       color: #fff;
-      border: 1px solid var(--border);
-      padding: 8px 14px;
+      border: 1px solid var(--gold-dim);
+      padding: 8px 18px;
       border-radius: 8px;
       font-weight: 700;
-      font-size: 13px;
       cursor: pointer;
+      transition: 0.15s;
     }
-    .btn.active {
+    .lang-btn.active {
       background: var(--gold);
-      color: #0b0d12;
+      color: #09090b;
       border-color: var(--gold);
     }
-    .tabs {
-      display: flex;
-      gap: 10px;
+    .section {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 22px 20px;
       margin-bottom: 16px;
     }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px 24px;
+    .warning-box {
+      background: rgba(239, 68, 68, 0.1);
+      border: 1.5px solid var(--danger);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
     }
-    h2 { color: var(--gold); font-size: 20px; margin-bottom: 6px; }
-    h3 { color: #fff; font-size: 16px; margin: 20px 0 8px; border-left: 3px solid var(--gold); padding-left: 10px; }
-    p, li { font-size: 14.5px; color: var(--text); margin-bottom: 8px; }
-    ul { padding-left: 20px; margin-bottom: 10px; }
-    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
-    .hidden { display: none; }
+    .warning-box h2 { color: #fca5a5; border-bottom-color: rgba(239, 68, 68, 0.3); }
+    h2 {
+      font-size: 19px;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    h3 { font-size: 15px; color: #fff; margin: 14px 0 6px; }
+    p { margin-bottom: 10px; font-size: 14px; }
+    ul { margin: 6px 0 12px 20px; font-size: 14px; }
+    li { margin-bottom: 6px; }
     a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
     footer {
       text-align: center;
-      margin-top: 24px;
-      font-size: 12.5px;
+      font-size: 13px;
       color: var(--muted);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.08);
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="brand">
-        <h1>AR TACTICAL FPS</h1>
-        <p>Bydml (Özhan Çetin) • Legal & Privacy Center</p>
-      </div>
-      <div class="controls">
-        <button id="lang-tr" class="btn active" onclick="setLang('tr')">🇹🇷 Türkçe</button>
-        <button id="lang-en" class="btn" onclick="setLang('en')">🇬🇧 English</button>
+      <div class="badge">AR SAVAŞ ARENASI • AR TACTICAL FPS</div>
+      <h1 id="page-title">Gizlilik Politikası, Hizmet Şartları ve Güvenlik Uyarıları</h1>
+      <div class="meta" id="page-meta">Geliştirici: Özhan Çetin • Yürürlük Tarihi: 18 Aralık 2026</div>
+      <div class="lang-bar">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
       </div>
     </header>
 
-    <div class="tabs">
-      <button id="tab-privacy" class="btn active" onclick="setTab('privacy')">Gizlilik Politikası</button>
-      <button id="tab-terms" class="btn" onclick="setTab('terms')">Hizmet Şartları</button>
+    <!-- ==================== TÜRKÇE ==================== -->
+    <div id="content-tr">
+      <div class="warning-box">
+        <h2>⚠️ ÖNEMLİ FİZİKSEL GÜVENLİK VE SAĞLIK UYARISI</h2>
+        <p><strong>AR Savaş Arenası</strong>, cihaz kamerası ve hareket sensörlerini kullanan gerçek dünya tabanlı bir Artırılmış Gerçeklik (AR) simülasyonudur. Oyunu oynamadan önce aşağıdaki kuralları okumanız ve kabul etmeniz zorunludur:</p>
+        <ul>
+          <li><strong>Çevre Güvenliği:</strong> Yalnızca güvenli, iyi aydınlatılmış, açık ve engellerden (merdiven, cam, trafik, su, kırılgan eşya) arındırılmış alanlarda oynayın. Sokaklarda, otoparklarda, araç/bisiklet kullanırken veya yürürken/koşarken kesinlikle oynamayın.</li>
+          <li><strong>Yerinizde Kalın:</strong> Oyun sırasında etrafınıza bakmak için dönebilirsiniz ancak ekrana bakarak yürümeyin veya koşmayın. Konum değiştirmeniz gerekiyorsa oyunu durdurup çevrenize bakın.</li>
+          <li><strong>Başkalarının Gizliliği ve Güvenliği:</strong> Oyunu bilmeyen veya rızası olmayan kişilere asla telefon/kamera doğrultmayın. İzinsiz olarak özel mülklere girmeyin.</li>
+          <li><strong>Sağlık ve Işığa Duyarlılık (Epilepsi) Uyarısı:</strong> Ekran parlamaları, hızlı görsel efektler, titreşim ve 360° dönme hareketleri ışığa duyarlı epilepsi nöbetlerini, baş dönmesini, mide bulantısını veya göz yorgunluğunu tetikleyebilir. Epilepsi, kalp rahatsızlığı, denge sorunu, hamilelik veya benzeri sağlık durumlarınız varsa oynamadan önce doktorunuza danışın. Rahatsızlık hissederseniz oyunu derhal bırakın.</li>
+          <li><strong>Risk Kabulü:</strong> Oyunu oynamaktan doğabilecek tüm fiziksel yaralanma, düşme, çarpma veya mal hasarı riskleri tamamen kullanıcının kendi sorumluluğundadır.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>1. Gizlilik Politikası</h2>
+        <p>Bu Gizlilik Politikası, <strong>Özhan Çetin</strong> ("Geliştirici", "biz") tarafından geliştirilen <strong>AR Savaş Arenası (AR Tactical FPS)</strong> mobil uygulamasının ("Uygulama") veri işleme esaslarını açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.</p>
+
+        <h3>1.1. Hesap ve Sunucu Politikası (Sıfır Veri Toplama)</h3>
+        <p>Uygulama herhangi bir kullanıcı hesabı, üyelik, e-posta kaydı veya harici internet sunucusu gerektirmez. Kişisel verileriniz tarafımızca herhangi bir bulut sunucusunda toplanmaz, saklanmaz veya üçüncü taraflara satılmaz.</p>
+
+        <h3>1.2. Kamera ve Cihaz İçi Yapay Zeka (Google ML Kit)</h3>
+        <p>Uygulama, artırılmış gerçeklik ve çok oyunculu vuruş algılama işlevleri için cihaz kameranızı ve cihaz üzerinde çalışan (internetsiz) Google ML Kit kütüphanelerini (yüz, vücut/poz ve insan silueti algılama) kullanır.</p>
+        <ul>
+          <li>Tüm kamera görüntüleri yalnızca cihazınızın belleğinde anlık (gerçek zamanlı) olarak işlenir ve işlem bitiminde derhal silinir.</li>
+          <li>Hiçbir fotoğraf, video veya ses kaydı alınmaz, cihazda saklanmaz veya herhangi bir sunucuya yüklenmez.</li>
+          <li>Algılama sistemi yalnızca ekrandaki hedefin isabet alıp almadığını belirlemek içindir; kimlik tespiti, yüz tanıma veya biyometrik veri profilleme kesinlikle yapılmaz.</li>
+        </ul>
+
+        <h3>1.3. Konum (GPS) ve Yerel Wi-Fi İletişimi</h3>
+        <ul>
+          <li><strong>Yerel Wi-Fi / Hotspot:</strong> Çok oyunculu mod tamamen internetsiz olarak aynı Wi-Fi veya Hotspot ağı üzerinden (UDP oda keşfi ve TCP maç iletişimi) çalışır. Maç verileri (vuruş, dron gönderimi, skor) yalnızca aynı ağdaki diğer oyuncunun cihazına iletilir.</li>
+          <li><strong>Konum İzni:</strong> Android sisteminde yerel Wi-Fi taraması ve maç içi göreli yön/konum senkronizasyonu için konum izni istenir. Uygulama arka planda konum toplamaz ve konum verilerinizi hiçbir harici sunucuya göndermez.</li>
+        </ul>
+
+        <h3>1.4. Hareket Sensörleri ve Yerel Depolama</h3>
+        <p>Cihazınızdaki jiroskop, ivmeölçer ve pusula sensörleri yalnızca 360° AR dronların uzayda konumlandırılması için kullanılır. Dil seçimi, ses seviyesi, buton düzeni ve açılan silah/dron tercihleriniz yalnızca kendi cihazınızda (yerel depolama) tutulur. Uygulamayı sildiğinizde bu veriler cihazınızdan kalıcı olarak silinir.</p>
+
+        <h3>1.5. Uygulama İçi Satın Alımlar</h3>
+        <p>Uygulama içinde isteğe bağlı kilit açma veya dijital içerik satın alımları sunulması durumunda, tüm ödeme işlemleri doğrudan <strong>Google Play Store</strong> veya <strong>Apple App Store</strong> altyapısı üzerinden gerçekleştirilir. Kredi kartı veya banka bilgileriniz hiçbir zaman geliştiriciye ulaşmaz.</p>
+
+        <h3>1.6. Çocukların Gizliliği</h3>
+        <p>Uygulama, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Gerçek dünya kamerası ve fiziksel hareket gerektirdiği için 18 yaşından küçük kullanıcıların uygulamayı yalnızca ebeveyn gözetiminde kullanması önerilir.</p>
+
+        <h3>1.7. KVKK, GDPR ve Kullanıcı Hakları</h3>
+        <p>Kişisel verileriniz sunucularımızda saklanmadığı için tüm kontrol cihazınızdadır. Kamera ve konum izinlerini cihaz ayarlarından dilediğiniz zaman kapatabilir, uygulama verilerini temizleyebilir veya gizlilikle ilgili her türlü sorunuz için <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> adresinden bizimle iletişime geçebilirsiniz.</p>
+      </div>
+
+      <div class="section">
+        <h2>2. Hizmet Şartları</h2>
+        <h3>2.1. Kullanım Lisansı ve Kısıtlamalar</h3>
+        <p>Geliştirici, size Uygulamayı yalnızca kişisel ve ticari olmayan eğlence amaçlı kullanmanız için sınırlı, devredilemez bir lisans verir. Uygulamanın kaynak kodunu tersine mühendislikle çözmek, kopyalamak, değiştirmek, hile/bot kullanmak veya ticari amaçla dağıtmak yasaktır.</p>
+
+        <h3>2.2. Sanal Öğeler ve Kurgusal İçerik</h3>
+        <p>Uygulamadaki tüm silahlar, dronlar ve görsel efektler tamamen kurgusal sanal simülasyon öğeleridir; gerçek dünya markaları veya silah üreticileriyle hiçbir bağlantısı yoktur. Sanal öğelerin gerçek parasal değeri yoktur ve devredilemez. Satın alma iadeleri ilgili mağazanın (Google Play / Apple App Store) politikalarına tabidir.</p>
+
+        <h3>2.3. Garanti Reddi ve Sorumluluğun Sınırlandırılması</h3>
+        <p>Uygulama "OLDUĞU GİBİ" ve "MEVCUT OLDUĞU GİBİ" sunulmaktadır. Cihaz sensörleri, kamera kalitesi, ışık koşulları veya yerel Wi-Fi ağı kaynaklı kesinti veya algılama hatalarından Geliştirici sorumlu tutulamaz. Yasaların izin verdiği en geniş ölçüde, Geliştirici; Uygulamanın kullanımından kaynaklanan doğrudan, dolaylı, arızi yaralanma, veri kaybı veya cihaz/mal hasarlarından sorumlu değildir.</p>
+
+        <h3>2.4. Apple App Store'a Özgü Şartlar</h3>
+        <p>Uygulamayı Apple App Store üzerinden indirmeniz halinde; bu şartların yalnızca siz ve Geliştirici (Özhan Çetin) arasında olduğunu, Apple'ın Uygulama ve içeriğinden, bakımından, desteğinden veya garanti taleplerinden sorumlu olmadığını kabul edersiniz.</p>
+
+        <h3>2.5. Değişiklikler ve İletişim</h3>
+        <p>Bu politika ve şartlar gerektiğinde güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır. Her türlü soru, destek ve yasal bildirim için:</p>
+        <p><strong>Geliştirici:</strong> Özhan Çetin<br>
+        <strong>E-posta:</strong> <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
+      </div>
     </div>
 
-    <!-- TÜRKÇE: GİZLİLİK POLİTİKASI -->
-    <article id="tr-privacy" class="card">
-      <h2>Gizlilik Politikası</h2>
-      <p class="meta">Yürürlük Tarihi: 18 Aralık 2026 • Geliştirici: Bydml (Özhan Çetin) • İletişim: <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
-      <p>Bu Gizlilik Politikası, <strong>Bydml (Özhan Çetin)</strong> tarafından sunulan <strong>AR Tactical FPS</strong> mobil uygulamasını Google Play Store veya Apple App Store üzerinden kullandığınızda verilerinizin nasıl işlendiğini açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
+    <!-- ==================== ENGLISH ==================== -->
+    <div id="content-en" class="hidden">
+      <div class="warning-box">
+        <h2>⚠️ IMPORTANT PHYSICAL SAFETY & HEALTH WARNING</h2>
+        <p><strong>AR Savaş Arenası (AR Tactical FPS)</strong> is a real-world Augmented Reality (AR) simulation using your device's camera and motion sensors. You must read and accept these safety rules before playing:</p>
+        <ul>
+          <li><strong>Check Your Surroundings:</strong> Play only in safe, well-lit, open areas clear of stairs, glass, traffic, water, and fragile objects. Never play on streets, in parking lots, while driving/cycling, or while walking/running.</li>
+          <li><strong>Stay in Place:</strong> You may rotate to look around, but do not walk or run while looking at the screen. If you need to move, pause the game and look where you are going.</li>
+          <li><strong>Respect Others & Property:</strong> Never point your phone or camera at people who are not playing or have not consented. Never trespass on private property.</li>
+          <li><strong>Health & Photosensitivity (Seizure) Warning:</strong> Flashing lights, rapid visual effects, vibration, and 360° turning may trigger photosensitive seizures, dizziness, nausea, or eye strain. Consult a doctor before playing if you have epilepsy, a heart condition, balance issues, are pregnant, or have any medical condition that could be aggravated. Stop immediately if you feel unwell.</li>
+          <li><strong>Assumption of Risk:</strong> You voluntarily assume all risks of physical injury, falls, collisions, or property damage arising from playing the game.</li>
+        </ul>
+      </div>
 
-      <h3>1. Topladığımız ve İşlediğimiz Bilgiler</h3>
-      <ul>
-        <li><strong>Kamera, Hareket ve Sensör Verileri:</strong> Uygulama; artırılmış gerçeklik (AR) dronlarını konumlandırmak ve çok oyunculu modda vuruş algılamak için cihazınızın kamerasını, ivmeölçerini, jiroskopunu ve pusulasını kullanır. Kamera görüntüleri ve hedef algılama işlemleri <strong>yalnızca cihazınız üzerinde (yerel olarak)</strong> anlık işlenir. Hiçbir fotoğraf, video, ses veya biyometrik veri (yüz tanıma vb.) kaydedilmez ve sunuculara gönderilmez.</li>
-        <li><strong>Konum ve Yerel Ağ (Wi-Fi):</strong> Çok oyunculu (Yerel Wi-Fi / Hotspot) modda aynı ağdaki oyuncuları keşfetmek ve maç içi yön/konum senkronizasyonu sağlamak için konum ve yerel IP bilgileri yalnızca oyun açıkken kullanılır. Arka planda konum toplanmaz.</li>
-        <li><strong>Oyun İçi Tercihler:</strong> Dil, ses/titreşim ayarları, buton düzeni ve kilidi açılan silah/dron bilgileri yalnızca cihazınızın yerel hafızasında saklanır.</li>
-        <li><strong>Satın Alma Bilgileri:</strong> Uygulama içi satın alımlar Google Play veya Apple App Store tarafından işlenir. Kredi kartı veya banka bilgileriniz bize asla ulaşmaz.</li>
-        <li><strong>Reklam ve Teknik Veriler:</strong> Uygulamada gösterilen standart ve isteğe bağlı ödüllü reklamlar için reklam ortakları (Google AdMob vb.), cihaz modeli, işletim sistemi, IP adresi, reklam tanımlayıcısı (AAID / IDFA) ve çökme günlüklerini kendi gizlilik politikaları çerçevesinde işleyebilir.</li>
-      </ul>
+      <div class="section">
+        <h2>1. Privacy Policy</h2>
+        <p>This Privacy Policy explains how <strong>Özhan Çetin</strong> ("Developer", "we") handles data in the <strong>AR Savaş Arenası (AR Tactical FPS)</strong> mobile application ("App"). By using the App, you agree to this Policy.</p>
 
-      <h3>2. Kameranın Görüş Alanındaki Kişiler</h3>
-      <p>Çok oyunculu modda hedef algılama sırasında kameranın görüş alanına giren kişiler yalnızca cihaz içi yapay zeka ile anlık olarak algılanır. Hiçbir görüntü cihaz dışına çıkmaz ve kimlik tespiti yapılmaz. Başkalarının yanında oynarken çevrenizdekileri bilgilendirmelisiniz.</p>
+        <h3>1.1. No Accounts & No External Servers</h3>
+        <p>The App does not require user accounts, registration, or external internet servers. We do not collect, store, or sell your personal data on any cloud server.</p>
 
-      <h3>3. Reklamlar ve İzleme Tercihleri</h3>
-      <p>Ödüllü reklamlar tamamen isteğe bağlıdır. Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve ilgili bölgelerde kişiselleştirilmiş reklamlar için onayınız istenir. iOS cihazlarda Apple Uygulama Takibi Şeffaflığı (ATT) izni sorulur; reddederseniz reklam tanımlayıcınız izleme için kullanılmaz.</p>
+        <h3>1.2. Camera & On-Device AI (Google ML Kit)</h3>
+        <p>The App uses your device camera and offline on-device Google ML Kit libraries (face detection, pose detection, and selfie segmentation) solely for AR gameplay and hit detection.</p>
+        <ul>
+          <li>All camera frames are processed locally in real time on your device's memory and are immediately discarded.</li>
+          <li>No photos, videos, or audio are ever recorded, stored, or uploaded to any server.</li>
+          <li>Detection is used strictly to determine in-game hits; we do not perform facial recognition, identity verification, or biometric profiling.</li>
+        </ul>
 
-      <h3>4. Verilerin Paylaşımı</h3>
-      <p>Kişisel verilerinizi satmıyoruz. Veriler yalnızca ödeme ve reklam sunumu için platform/reklam sağlayıcılarıyla (Google Play, Apple App Store, Google AdMob), yerel Wi-Fi maçı sırasında aynı ağdaki rakip cihazla ve yasal zorunluluk hallerinde yetkili makamlarla paylaşılır.</p>
+        <h3>1.3. Location (GPS) & Local Wi-Fi (LAN)</h3>
+        <ul>
+          <li><strong>Local Wi-Fi / Hotspot:</strong> Multiplayer operates entirely offline over your local Wi-Fi or Hotspot network (UDP room discovery and TCP match messaging). Gameplay data is transmitted only between devices on the same local network.</li>
+          <li><strong>Location Permission:</strong> Required by Android for local Wi-Fi discovery and in-match relative position/orientation sync. The App does not collect location in the background and never sends your location to external servers.</li>
+        </ul>
 
-      <h3>5. Yaş Sınırı ve Çocukların Gizliliği</h3>
-      <p>Uygulama <strong>16 yaş ve üzeri</strong> kullanıcılar içindir (18 yaş altındakiler ebeveyn gözetiminde oynamalıdır). 13 yaşın altındaki çocuklardan bilerek veri toplamıyoruz. Böyle bir durum fark ederseniz <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> adresinden bize ulaşın.</p>
+        <h3>1.4. Motion Sensors & Local Storage</h3>
+        <p>Gyroscope, accelerometer, and compass sensors are used solely to position 360° AR drones in space. Preferences (language, volume, button layout, unlocked items) are stored locally on your device and are permanently deleted when you uninstall the App.</p>
 
-      <h3>6. Uluslararası Gizlilik Haklarınız (KVKK, GDPR, CCPA)</h3>
-      <p>6698 sayılı KVKK (Türkiye), GDPR (AB/Birleşik Krallık) ve CCPA (ABD) kapsamında verilerinize erişme, düzeltme, silme ve kişiselleştirilmiş reklamlardan çıkma haklarına sahipsiniz. Talepleriniz için <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> adresine yazabilirsiniz.</p>
-    </article>
+        <h3>1.5. In-App Purchases</h3>
+        <p>If optional in-app purchases are offered, all transactions are processed exclusively by <strong>Google Play Store</strong> or <strong>Apple App Store</strong>. Your payment or banking details never reach the Developer.</p>
 
-    <!-- TÜRKÇE: HİZMET ŞARTLARI -->
-    <article id="tr-terms" class="card hidden">
-      <h2>Hizmet Şartları</h2>
-      <p class="meta">Yürürlük Tarihi: 18 Aralık 2026 • Geliştirici: Bydml (Özhan Çetin) • Sakarya, Türkiye</p>
+        <h3>1.6. Children's Privacy</h3>
+        <p>We do not knowingly collect personal information from children under 13. Due to real-world camera and physical movement requirements, users under 18 should play only under parental supervision.</p>
 
-      <h3>1. Kabul ve Yaş Sınırı</h3>
-      <p><strong>AR Tactical FPS</strong> uygulamasını indirerek veya kullanarak bu Hizmet Şartlarını ve Gizlilik Politikasını kabul etmiş olursunuz. Uygulamayı kullanmak için en az <strong>16 yaşında</strong> olmalısınız (18 yaş altındakiler için ebeveyn gözetimi gerekir). 13 yaşından küçükler uygulamayı kullanamaz.</p>
+        <h3>1.7. Your Rights (GDPR / CCPA / KVKK)</h3>
+        <p>Because your data stays on your device, you maintain full control. You can revoke camera or location permissions at any time in your device settings or contact us at <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a>.</p>
+      </div>
 
-      <h3>2. Fiziksel Güvenlik, Sağlık ve Risk Kabulü</h3>
-      <ul>
-        <li><strong>Sadece Güvenli Alanlarda Oynayın:</strong> İyi aydınlatılmış, engellerden, merdivenlerden, trafikten, sudan ve kırılgan nesnelerden arındırılmış özel alanlarda oynayın. Sokaklarda, yollarda, otoparklarda veya araç/bisiklet kullanırken kesinlikle oynamayın.</li>
-        <li><strong>Yerinizde Kalın:</strong> Koşmayın, tırmanmayın ve yürüyerek oynamayın. Çevrenize her zaman dikkat edin.</li>
-        <li><strong>Başkalarına Saygı:</strong> Oyundan haberi veya rızası olmayan kişilere asla telefonunuzu doğrultmayın. İzin almadan özel mülklere girmeyin.</li>
-        <li><strong>Sağlık ve Nöbet Uyarısı:</strong> Yanıp sönen ışıklar, titreşim ve 360° dönme hareketleri ışığa duyarlı epilepsi nöbetlerini veya baş dönmesini tetikleyebilir. Rahatsızlık hissederseniz hemen durun.</li>
-      </ul>
-      <p>Yasaların izin verdiği en geniş ölçüde, Geliştirici (Bydml / Özhan Çetin) oyunun kullanımı sırasında oluşabilecek yaralanma, kaza veya mal hasarından sorumlu değildir.</p>
+      <div class="section">
+        <h2>2. Terms of Service</h2>
+        <h3>2.1. License & Restrictions</h3>
+        <p>We grant you a limited, personal, non-transferable, non-commercial license to use the App. You may not reverse engineer, decompile, modify, cheat, or commercially exploit the App.</p>
 
-      <h3>3. Sanal Eşyalar, Satın Alımlar ve Reklamlar</h3>
-      <p>Uygulama içi silahlar, dronlar ve sanal öğeler gerçek para değeri taşımaz, devredilemez ve nakde çevrilemez. Uygulama içi satın alımlar ve iadeler Google Play Store veya Apple App Store politikalarına tabidir.</p>
+        <h3>2.2. Virtual Items & Fictional Content</h3>
+        <p>All weapons, drones, and effects are fictional virtual items with no affiliation to real-world brands. Virtual items have no monetary value and cannot be transferred. Refunds are governed by Google Play or Apple App Store policies.</p>
 
-      <h3>4. Fikri Mülkiyet ve Lisans</h3>
-      <p>Uygulamadaki tüm yazılım, tasarım, ses ve görseller Bydml (Özhan Çetin) veya lisans verenlerine aittir. Tersine mühendislik, hile, kopyalama ve ticari kullanım yasaktır. Oyun içi silahlar tamamen kurgusal/simülasyon amaçlıdır.</p>
+        <h3>2.3. Disclaimer & Limitation of Liability</h3>
+        <p>The App is provided "AS IS" and "AS AVAILABLE" without warranties of any kind. Accuracy depends on device sensors, lighting, and local network conditions. To the fullest extent permitted by law, the Developer shall not be liable for any direct, indirect, incidental, or consequential damages, personal injury, or property damage resulting from your use of the App.</p>
 
-      <h3>5. Apple App Store'a Özgü Şartlar (iOS)</h3>
-      <p>Uygulamayı Apple App Store'dan edindiyseniz; bu şartlar yalnızca sizinle Geliştirici (Özhan Çetin) arasındadır, Apple Inc. taraf değildir ve bakım/destek yükümlülüğü yoktur. Ürün sorumluluğu, yasal uyum ve fikri mülkiyet taleplerinden Geliştirici sorumludur. Apple ve iştirakleri bu şartların üçüncü taraf lehtarlarıdır.</p>
+        <h3>2.4. Apple App Store Terms</h3>
+        <p>If downloaded from the Apple App Store, these Terms are strictly between you and the Developer (Özhan Çetin), not Apple. Apple has no obligation to provide maintenance, support, or warranty for the App.</p>
 
-      <h3>6. Uygulanacak Hukuk</h3>
-      <p>Bu şartlar Türkiye Cumhuriyeti kanunlarına tabidir ve uyuşmazlıklarda Sakarya (Türkiye) Mahkemeleri yetkilidir (tüketicilerin kendi ülkelerindeki zorunlu yasal hakları saklıdır).</p>
-    </article>
-
-    <!-- ENGLISH: PRIVACY POLICY -->
-    <article id="en-privacy" class="card hidden">
-      <h2>Privacy Policy</h2>
-      <p class="meta">Effective Date: December 18, 2026 • Developer: Bydml (Özhan Çetin) • Contact: <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
-      <p>This Privacy Policy explains how <strong>Bydml (Özhan Çetin)</strong> ("Developer", "we") handles information when you use the <strong>AR Tactical FPS</strong> mobile application ("App") via Google Play Store or Apple App Store. By using the App, you agree to this policy.</p>
-
-      <h3>1. Information We Collect and Process</h3>
-      <ul>
-        <li><strong>Camera, Motion, and Sensor Data:</strong> The App uses your device's camera, accelerometer, gyroscope, and compass to position Augmented Reality (AR) drones and detect hits in multiplayer mode. Camera frames and hit detection are processed <strong>strictly on-device (locally)</strong> in real time. No photos, videos, audio, or biometric identifiers (such as facial recognition data) are stored or uploaded to any server.</li>
-        <li><strong>Location and Local Network (Wi-Fi):</strong> In Local Wi-Fi / Hotspot multiplayer mode, location and local IP information are used only while the game is active to discover nearby rooms and synchronize gameplay. We do not collect background location.</li>
-        <li><strong>Game Preferences:</strong> Language, audio/vibration settings, button layout, and unlocked weapons/drones are stored locally on your device.</li>
-        <li><strong>In-App Purchases:</strong> Purchases are processed by Google Play or Apple App Store. We never receive your credit card or banking details.</li>
-        <li><strong>Advertising & Technical Data:</strong> For standard and optional rewarded ads, third-party ad partners (such as Google AdMob) may process device model, OS version, IP address, advertising ID (AAID / IDFA), ad interactions, and crash logs under their own privacy policies.</li>
-      </ul>
-
-      <h3>2. Bystanders in Camera View</h3>
-      <p>During multiplayer hit detection, people appearing in the camera view are processed momentarily on-device only. No images leave your device and no one is identified. Always inform people around you before playing.</p>
-
-      <h3>3. Advertising and Tracking Choices</h3>
-      <p>Rewarded ads are strictly optional. Where required by law (EEA, UK, etc.), consent is requested before personalized ads are shown. On iOS, Apple's App Tracking Transparency (ATT) permission is requested; if declined, your advertising ID is not used for tracking.</p>
-
-      <h3>4. Data Sharing</h3>
-      <p>We do not sell your personal data. Data is shared only with platform/ad providers (Google Play, Apple App Store, Google AdMob) to process payments and serve ads, with your opponent's device over local Wi-Fi during a match, or when required by law.</p>
-
-      <h3>5. Age Requirement and Children's Privacy</h3>
-      <p>The App is intended for users aged <strong>16 and older</strong> (users under 18 should play under parental supervision). We do not knowingly collect personal data from children under 13. If you believe we have collected such data, contact <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> for immediate deletion.</p>
-
-      <h3>6. Your Privacy Rights (KVKK, GDPR, CCPA)</h3>
-      <p>Depending on your region (Turkey KVKK, EU/UK GDPR, US CCPA/CPRA), you have the right to access, correct, delete your data, or opt out of personalized advertising. Contact us at <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a>.</p>
-    </article>
-
-    <!-- ENGLISH: TERMS OF SERVICE -->
-    <article id="en-terms" class="card hidden">
-      <h2>Terms of Service</h2>
-      <p class="meta">Effective Date: December 18, 2026 • Developer: Bydml (Özhan Çetin) • Sakarya, Türkiye</p>
-
-      <h3>1. Acceptance and Eligibility</h3>
-      <p>By downloading or using <strong>AR Tactical FPS</strong>, you agree to these Terms and our Privacy Policy. You must be at least <strong>16 years old</strong> to use the App (parental supervision is required for users under 18). Users under 13 are not permitted to use the App.</p>
-
-      <h3>2. Physical Safety, Health, and Assumption of Risk</h3>
-      <ul>
-        <li><strong>Play Only in Safe Private Spaces:</strong> Play only in open, well-lit private spaces clear of stairs, traffic, water, and fragile objects. Never play on streets, near roads, in parking lots, or while driving or cycling.</li>
-        <li><strong>Stay Alert:</strong> Do not run, climb, or walk while looking at the screen. Always watch your surroundings.</li>
-        <li><strong>Respect Others:</strong> Never point your device at people who are not participating in the game. Never trespass on private property.</li>
-        <li><strong>Health & Seizure Warning:</strong> Flashing lights, vibration, and 360° turning may trigger photosensitive seizures or dizziness. Consult a doctor if you have a history of seizures or medical conditions, and stop immediately if you feel unwell.</li>
-      </ul>
-      <p>To the maximum extent permitted by law, the Developer (Bydml / Özhan Çetin) is not liable for any physical injury, accident, or property damage arising from your use of the App.</p>
-
-      <h3>3. Virtual Items, Purchases, and Rewarded Ads</h3>
-      <p>Virtual weapons, drones, and items have no real-world monetary value and cannot be transferred or redeemed for cash. Purchases and refunds are governed by Google Play Store or Apple App Store terms.</p>
-
-      <h3>4. Intellectual Property and License</h3>
-      <p>All code, artwork, audio, and trademarks in AR Tactical FPS belong to Bydml (Özhan Çetin) or its licensors. Reverse engineering, cheating, copying, or commercial use is prohibited. In-game weapons are fictional simulations with no affiliation to real-world manufacturers.</p>
-
-      <h3>5. Apple App Store Specific Terms (iOS)</h3>
-      <p>If you obtained the App from the Apple App Store: these Terms are between you and the Developer (Özhan Çetin) only, not Apple Inc. Apple has no obligation to provide maintenance or support, and is not responsible for product liability, legal compliance, or intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these Terms.</p>
-
-      <h3>6. Governing Law</h3>
-      <p>These Terms are governed by the laws of the Republic of Türkiye, with exclusive jurisdiction in the courts of Sakarya, Türkiye, without limiting mandatory consumer protection rights in your country of residence.</p>
-    </article>
+        <h3>2.5. Changes & Contact</h3>
+        <p>We may update these terms from time to time. The latest version will always be available on this page. For support or legal inquiries:</p>
+        <p><strong>Developer:</strong> Özhan Çetin<br>
+        <strong>Email:</strong> <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
+      </div>
+    </div>
 
     <footer>
-      © 2026 Bydml (Özhan Çetin) • AR Tactical FPS • <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a>
+      © 2026 Özhan Çetin — AR Savaş Arenası (AR Tactical FPS)
     </footer>
   </div>
 
   <script>
-    let currentLang = 'tr';
-    let currentTab = 'privacy';
-    function updateView() {
-      ['tr-privacy', 'tr-terms', 'en-privacy', 'en-terms'].forEach(id => {
-        document.getElementById(id).classList.add('hidden');
-      });
-      document.getElementById(`${currentLang}-${currentTab}`).classList.remove('hidden');
-      document.getElementById('lang-tr').classList.toggle('active', currentLang === 'tr');
-      document.getElementById('lang-en').classList.toggle('active', currentLang === 'en');
-      document.getElementById('tab-privacy').classList.toggle('active', currentTab === 'privacy');
-      document.getElementById('tab-terms').classList.toggle('active', currentTab === 'terms');
-      document.getElementById('tab-privacy').textContent = currentLang === 'tr' ? 'Gizlilik Politikası' : 'Privacy Policy';
-      document.getElementById('tab-terms').textContent = currentLang === 'tr' ? 'Hizmet Şartları' : 'Terms of Service';
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('page-title').textContent = isTr
+        ? 'Gizlilik Politikası, Hizmet Şartları ve Güvenlik Uyarıları'
+        : 'Privacy Policy, Terms of Service & Safety Warnings';
+      document.getElementById('page-meta').textContent = isTr
+        ? 'Geliştirici: Özhan Çetin • Yürürlük Tarihi: 18 Aralık 2026'
+        : 'Developer: Özhan Çetin • Effective Date: December 18, 2026';
     }
-    function setLang(l) { currentLang = l; updateView(); }
-    function setTab(t) { currentTab = t; updateView(); }
   </script>
 </body>
 </html><!DOCTYPE html>
@@ -250,246 +281,277 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AR Tactical FPS — Privacy Policy & Terms | Bydml</title>
+  <title>AR Savaş Arenası (AR Tactical FPS) - Gizlilik Politikası & Hizmet Şartları</title>
   <style>
     :root {
-      --bg: #0b0d12;
-      --card: #131722;
-      --border: rgba(245, 185, 53, 0.35);
+      --bg: #09090b;
+      --card: #121217;
       --gold: #f5b935;
+      --gold-dim: rgba(245, 185, 53, 0.25);
       --text: #e2e8f0;
       --muted: #94a3b8;
+      --danger: #ef4444;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-family: 'Segoe UI', Roboto, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 20px 14px 50px;
+      padding: 20px 14px 60px;
     }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-    }
+    .container { max-width: 860px; margin: 0 auto; }
     header {
       background: var(--card);
-      border: 1px solid var(--border);
+      border: 1px solid var(--gold-dim);
       border-radius: 14px;
-      padding: 22px;
-      margin-bottom: 18px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
+      padding: 24px 20px;
+      text-align: center;
+      margin-bottom: 20px;
     }
-    .brand h1 { font-size: 22px; color: var(--gold); letter-spacing: 0.5px; }
-    .brand p { font-size: 13px; color: var(--muted); margin-top: 2px; }
-    .controls { display: flex; gap: 8px; flex-wrap: wrap; }
-    .btn {
-      background: #1e2433;
+    .badge {
+      display: inline-block;
+      background: rgba(245, 185, 53, 0.14);
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 24px; color: #fff; margin-bottom: 6px; }
+    .meta { font-size: 13px; color: var(--muted); }
+    .lang-bar {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .lang-btn {
+      background: #1c1c24;
       color: #fff;
-      border: 1px solid var(--border);
-      padding: 8px 14px;
+      border: 1px solid var(--gold-dim);
+      padding: 8px 18px;
       border-radius: 8px;
       font-weight: 700;
-      font-size: 13px;
       cursor: pointer;
+      transition: 0.15s;
     }
-    .btn.active {
+    .lang-btn.active {
       background: var(--gold);
-      color: #0b0d12;
+      color: #09090b;
       border-color: var(--gold);
     }
-    .tabs {
-      display: flex;
-      gap: 10px;
+    .section {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 12px;
+      padding: 22px 20px;
       margin-bottom: 16px;
     }
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px 24px;
+    .warning-box {
+      background: rgba(239, 68, 68, 0.1);
+      border: 1.5px solid var(--danger);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
     }
-    h2 { color: var(--gold); font-size: 20px; margin-bottom: 6px; }
-    h3 { color: #fff; font-size: 16px; margin: 20px 0 8px; border-left: 3px solid var(--gold); padding-left: 10px; }
-    p, li { font-size: 14.5px; color: var(--text); margin-bottom: 8px; }
-    ul { padding-left: 20px; margin-bottom: 10px; }
-    .meta { font-size: 13px; color: var(--muted); margin-bottom: 16px; }
-    .hidden { display: none; }
+    .warning-box h2 { color: #fca5a5; border-bottom-color: rgba(239, 68, 68, 0.3); }
+    h2 {
+      font-size: 19px;
+      color: var(--gold);
+      border-bottom: 1px solid var(--gold-dim);
+      padding-bottom: 8px;
+      margin-bottom: 14px;
+    }
+    h3 { font-size: 15px; color: #fff; margin: 14px 0 6px; }
+    p { margin-bottom: 10px; font-size: 14px; }
+    ul { margin: 6px 0 12px 20px; font-size: 14px; }
+    li { margin-bottom: 6px; }
     a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .hidden { display: none; }
     footer {
       text-align: center;
-      margin-top: 24px;
-      font-size: 12.5px;
+      font-size: 13px;
       color: var(--muted);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(255,255,255,0.08);
     }
   </style>
 </head>
 <body>
   <div class="container">
     <header>
-      <div class="brand">
-        <h1>AR TACTICAL FPS</h1>
-        <p>Bydml (Özhan Çetin) • Legal & Privacy Center</p>
-      </div>
-      <div class="controls">
-        <button id="lang-tr" class="btn active" onclick="setLang('tr')">🇹🇷 Türkçe</button>
-        <button id="lang-en" class="btn" onclick="setLang('en')">🇬🇧 English</button>
+      <div class="badge">AR SAVAŞ ARENASI • AR TACTICAL FPS</div>
+      <h1 id="page-title">Gizlilik Politikası, Hizmet Şartları ve Güvenlik Uyarıları</h1>
+      <div class="meta" id="page-meta">Geliştirici: Özhan Çetin • Yürürlük Tarihi: 18 Aralık 2026</div>
+      <div class="lang-bar">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">🇹🇷 Türkçe</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">🇬🇧 English</button>
       </div>
     </header>
 
-    <div class="tabs">
-      <button id="tab-privacy" class="btn active" onclick="setTab('privacy')">Gizlilik Politikası</button>
-      <button id="tab-terms" class="btn" onclick="setTab('terms')">Hizmet Şartları</button>
+    <!-- ==================== TÜRKÇE ==================== -->
+    <div id="content-tr">
+      <div class="warning-box">
+        <h2>⚠️ ÖNEMLİ FİZİKSEL GÜVENLİK VE SAĞLIK UYARISI</h2>
+        <p><strong>AR Savaş Arenası</strong>, cihaz kamerası ve hareket sensörlerini kullanan gerçek dünya tabanlı bir Artırılmış Gerçeklik (AR) simülasyonudur. Oyunu oynamadan önce aşağıdaki kuralları okumanız ve kabul etmeniz zorunludur:</p>
+        <ul>
+          <li><strong>Çevre Güvenliği:</strong> Yalnızca güvenli, iyi aydınlatılmış, açık ve engellerden (merdiven, cam, trafik, su, kırılgan eşya) arındırılmış alanlarda oynayın. Sokaklarda, otoparklarda, araç/bisiklet kullanırken veya yürürken/koşarken kesinlikle oynamayın.</li>
+          <li><strong>Yerinizde Kalın:</strong> Oyun sırasında etrafınıza bakmak için dönebilirsiniz ancak ekrana bakarak yürümeyin veya koşmayın. Konum değiştirmeniz gerekiyorsa oyunu durdurup çevrenize bakın.</li>
+          <li><strong>Başkalarının Gizliliği ve Güvenliği:</strong> Oyunu bilmeyen veya rızası olmayan kişilere asla telefon/kamera doğrultmayın. İzinsiz olarak özel mülklere girmeyin.</li>
+          <li><strong>Sağlık ve Işığa Duyarlılık (Epilepsi) Uyarısı:</strong> Ekran parlamaları, hızlı görsel efektler, titreşim ve 360° dönme hareketleri ışığa duyarlı epilepsi nöbetlerini, baş dönmesini, mide bulantısını veya göz yorgunluğunu tetikleyebilir. Epilepsi, kalp rahatsızlığı, denge sorunu, hamilelik veya benzeri sağlık durumlarınız varsa oynamadan önce doktorunuza danışın. Rahatsızlık hissederseniz oyunu derhal bırakın.</li>
+          <li><strong>Risk Kabulü:</strong> Oyunu oynamaktan doğabilecek tüm fiziksel yaralanma, düşme, çarpma veya mal hasarı riskleri tamamen kullanıcının kendi sorumluluğundadır.</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>1. Gizlilik Politikası</h2>
+        <p>Bu Gizlilik Politikası, <strong>Özhan Çetin</strong> ("Geliştirici", "biz") tarafından geliştirilen <strong>AR Savaş Arenası (AR Tactical FPS)</strong> mobil uygulamasının ("Uygulama") veri işleme esaslarını açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş sayılırsınız.</p>
+
+        <h3>1.1. Hesap ve Sunucu Politikası (Sıfır Veri Toplama)</h3>
+        <p>Uygulama herhangi bir kullanıcı hesabı, üyelik, e-posta kaydı veya harici internet sunucusu gerektirmez. Kişisel verileriniz tarafımızca herhangi bir bulut sunucusunda toplanmaz, saklanmaz veya üçüncü taraflara satılmaz.</p>
+
+        <h3>1.2. Kamera ve Cihaz İçi Yapay Zeka (Google ML Kit)</h3>
+        <p>Uygulama, artırılmış gerçeklik ve çok oyunculu vuruş algılama işlevleri için cihaz kameranızı ve cihaz üzerinde çalışan (internetsiz) Google ML Kit kütüphanelerini (yüz, vücut/poz ve insan silueti algılama) kullanır.</p>
+        <ul>
+          <li>Tüm kamera görüntüleri yalnızca cihazınızın belleğinde anlık (gerçek zamanlı) olarak işlenir ve işlem bitiminde derhal silinir.</li>
+          <li>Hiçbir fotoğraf, video veya ses kaydı alınmaz, cihazda saklanmaz veya herhangi bir sunucuya yüklenmez.</li>
+          <li>Algılama sistemi yalnızca ekrandaki hedefin isabet alıp almadığını belirlemek içindir; kimlik tespiti, yüz tanıma veya biyometrik veri profilleme kesinlikle yapılmaz.</li>
+        </ul>
+
+        <h3>1.3. Konum (GPS) ve Yerel Wi-Fi İletişimi</h3>
+        <ul>
+          <li><strong>Yerel Wi-Fi / Hotspot:</strong> Çok oyunculu mod tamamen internetsiz olarak aynı Wi-Fi veya Hotspot ağı üzerinden (UDP oda keşfi ve TCP maç iletişimi) çalışır. Maç verileri (vuruş, dron gönderimi, skor) yalnızca aynı ağdaki diğer oyuncunun cihazına iletilir.</li>
+          <li><strong>Konum İzni:</strong> Android sisteminde yerel Wi-Fi taraması ve maç içi göreli yön/konum senkronizasyonu için konum izni istenir. Uygulama arka planda konum toplamaz ve konum verilerinizi hiçbir harici sunucuya göndermez.</li>
+        </ul>
+
+        <h3>1.4. Hareket Sensörleri ve Yerel Depolama</h3>
+        <p>Cihazınızdaki jiroskop, ivmeölçer ve pusula sensörleri yalnızca 360° AR dronların uzayda konumlandırılması için kullanılır. Dil seçimi, ses seviyesi, buton düzeni ve açılan silah/dron tercihleriniz yalnızca kendi cihazınızda (yerel depolama) tutulur. Uygulamayı sildiğinizde bu veriler cihazınızdan kalıcı olarak silinir.</p>
+
+        <h3>1.5. Uygulama İçi Satın Alımlar</h3>
+        <p>Uygulama içinde isteğe bağlı kilit açma veya dijital içerik satın alımları sunulması durumunda, tüm ödeme işlemleri doğrudan <strong>Google Play Store</strong> veya <strong>Apple App Store</strong> altyapısı üzerinden gerçekleştirilir. Kredi kartı veya banka bilgileriniz hiçbir zaman geliştiriciye ulaşmaz.</p>
+
+        <h3>1.6. Çocukların Gizliliği</h3>
+        <p>Uygulama, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Gerçek dünya kamerası ve fiziksel hareket gerektirdiği için 18 yaşından küçük kullanıcıların uygulamayı yalnızca ebeveyn gözetiminde kullanması önerilir.</p>
+
+        <h3>1.7. KVKK, GDPR ve Kullanıcı Hakları</h3>
+        <p>Kişisel verileriniz sunucularımızda saklanmadığı için tüm kontrol cihazınızdadır. Kamera ve konum izinlerini cihaz ayarlarından dilediğiniz zaman kapatabilir, uygulama verilerini temizleyebilir veya gizlilikle ilgili her türlü sorunuz için <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> adresinden bizimle iletişime geçebilirsiniz.</p>
+      </div>
+
+      <div class="section">
+        <h2>2. Hizmet Şartları</h2>
+        <h3>2.1. Kullanım Lisansı ve Kısıtlamalar</h3>
+        <p>Geliştirici, size Uygulamayı yalnızca kişisel ve ticari olmayan eğlence amaçlı kullanmanız için sınırlı, devredilemez bir lisans verir. Uygulamanın kaynak kodunu tersine mühendislikle çözmek, kopyalamak, değiştirmek, hile/bot kullanmak veya ticari amaçla dağıtmak yasaktır.</p>
+
+        <h3>2.2. Sanal Öğeler ve Kurgusal İçerik</h3>
+        <p>Uygulamadaki tüm silahlar, dronlar ve görsel efektler tamamen kurgusal sanal simülasyon öğeleridir; gerçek dünya markaları veya silah üreticileriyle hiçbir bağlantısı yoktur. Sanal öğelerin gerçek parasal değeri yoktur ve devredilemez. Satın alma iadeleri ilgili mağazanın (Google Play / Apple App Store) politikalarına tabidir.</p>
+
+        <h3>2.3. Garanti Reddi ve Sorumluluğun Sınırlandırılması</h3>
+        <p>Uygulama "OLDUĞU GİBİ" ve "MEVCUT OLDUĞU GİBİ" sunulmaktadır. Cihaz sensörleri, kamera kalitesi, ışık koşulları veya yerel Wi-Fi ağı kaynaklı kesinti veya algılama hatalarından Geliştirici sorumlu tutulamaz. Yasaların izin verdiği en geniş ölçüde, Geliştirici; Uygulamanın kullanımından kaynaklanan doğrudan, dolaylı, arızi yaralanma, veri kaybı veya cihaz/mal hasarlarından sorumlu değildir.</p>
+
+        <h3>2.4. Apple App Store'a Özgü Şartlar</h3>
+        <p>Uygulamayı Apple App Store üzerinden indirmeniz halinde; bu şartların yalnızca siz ve Geliştirici (Özhan Çetin) arasında olduğunu, Apple'ın Uygulama ve içeriğinden, bakımından, desteğinden veya garanti taleplerinden sorumlu olmadığını kabul edersiniz.</p>
+
+        <h3>2.5. Değişiklikler ve İletişim</h3>
+        <p>Bu politika ve şartlar gerektiğinde güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır. Her türlü soru, destek ve yasal bildirim için:</p>
+        <p><strong>Geliştirici:</strong> Özhan Çetin<br>
+        <strong>E-posta:</strong> <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
+      </div>
     </div>
 
-    <!-- TÜRKÇE: GİZLİLİK POLİTİKASI -->
-    <article id="tr-privacy" class="card">
-      <h2>Gizlilik Politikası</h2>
-      <p class="meta">Yürürlük Tarihi: 18 Aralık 2026 • Geliştirici: Bydml (Özhan Çetin) • İletişim: <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
-      <p>Bu Gizlilik Politikası, <strong>Bydml (Özhan Çetin)</strong> tarafından sunulan <strong>AR Tactical FPS</strong> mobil uygulamasını Google Play Store veya Apple App Store üzerinden kullandığınızda verilerinizin nasıl işlendiğini açıklar. Uygulamayı kullanarak bu politikayı kabul etmiş olursunuz.</p>
+    <!-- ==================== ENGLISH ==================== -->
+    <div id="content-en" class="hidden">
+      <div class="warning-box">
+        <h2>⚠️ IMPORTANT PHYSICAL SAFETY & HEALTH WARNING</h2>
+        <p><strong>AR Savaş Arenası (AR Tactical FPS)</strong> is a real-world Augmented Reality (AR) simulation using your device's camera and motion sensors. You must read and accept these safety rules before playing:</p>
+        <ul>
+          <li><strong>Check Your Surroundings:</strong> Play only in safe, well-lit, open areas clear of stairs, glass, traffic, water, and fragile objects. Never play on streets, in parking lots, while driving/cycling, or while walking/running.</li>
+          <li><strong>Stay in Place:</strong> You may rotate to look around, but do not walk or run while looking at the screen. If you need to move, pause the game and look where you are going.</li>
+          <li><strong>Respect Others & Property:</strong> Never point your phone or camera at people who are not playing or have not consented. Never trespass on private property.</li>
+          <li><strong>Health & Photosensitivity (Seizure) Warning:</strong> Flashing lights, rapid visual effects, vibration, and 360° turning may trigger photosensitive seizures, dizziness, nausea, or eye strain. Consult a doctor before playing if you have epilepsy, a heart condition, balance issues, are pregnant, or have any medical condition that could be aggravated. Stop immediately if you feel unwell.</li>
+          <li><strong>Assumption of Risk:</strong> You voluntarily assume all risks of physical injury, falls, collisions, or property damage arising from playing the game.</li>
+        </ul>
+      </div>
 
-      <h3>1. Topladığımız ve İşlediğimiz Bilgiler</h3>
-      <ul>
-        <li><strong>Kamera, Hareket ve Sensör Verileri:</strong> Uygulama; artırılmış gerçeklik (AR) dronlarını konumlandırmak ve çok oyunculu modda vuruş algılamak için cihazınızın kamerasını, ivmeölçerini, jiroskopunu ve pusulasını kullanır. Kamera görüntüleri ve hedef algılama işlemleri <strong>yalnızca cihazınız üzerinde (yerel olarak)</strong> anlık işlenir. Hiçbir fotoğraf, video, ses veya biyometrik veri (yüz tanıma vb.) kaydedilmez ve sunuculara gönderilmez.</li>
-        <li><strong>Konum ve Yerel Ağ (Wi-Fi):</strong> Çok oyunculu (Yerel Wi-Fi / Hotspot) modda aynı ağdaki oyuncuları keşfetmek ve maç içi yön/konum senkronizasyonu sağlamak için konum ve yerel IP bilgileri yalnızca oyun açıkken kullanılır. Arka planda konum toplanmaz.</li>
-        <li><strong>Oyun İçi Tercihler:</strong> Dil, ses/titreşim ayarları, buton düzeni ve kilidi açılan silah/dron bilgileri yalnızca cihazınızın yerel hafızasında saklanır.</li>
-        <li><strong>Satın Alma Bilgileri:</strong> Uygulama içi satın alımlar Google Play veya Apple App Store tarafından işlenir. Kredi kartı veya banka bilgileriniz bize asla ulaşmaz.</li>
-        <li><strong>Reklam ve Teknik Veriler:</strong> Uygulamada gösterilen standart ve isteğe bağlı ödüllü reklamlar için reklam ortakları (Google AdMob vb.), cihaz modeli, işletim sistemi, IP adresi, reklam tanımlayıcısı (AAID / IDFA) ve çökme günlüklerini kendi gizlilik politikaları çerçevesinde işleyebilir.</li>
-      </ul>
+      <div class="section">
+        <h2>1. Privacy Policy</h2>
+        <p>This Privacy Policy explains how <strong>Özhan Çetin</strong> ("Developer", "we") handles data in the <strong>AR Savaş Arenası (AR Tactical FPS)</strong> mobile application ("App"). By using the App, you agree to this Policy.</p>
 
-      <h3>2. Kameranın Görüş Alanındaki Kişiler</h3>
-      <p>Çok oyunculu modda hedef algılama sırasında kameranın görüş alanına giren kişiler yalnızca cihaz içi yapay zeka ile anlık olarak algılanır. Hiçbir görüntü cihaz dışına çıkmaz ve kimlik tespiti yapılmaz. Başkalarının yanında oynarken çevrenizdekileri bilgilendirmelisiniz.</p>
+        <h3>1.1. No Accounts & No External Servers</h3>
+        <p>The App does not require user accounts, registration, or external internet servers. We do not collect, store, or sell your personal data on any cloud server.</p>
 
-      <h3>3. Reklamlar ve İzleme Tercihleri</h3>
-      <p>Ödüllü reklamlar tamamen isteğe bağlıdır. Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve ilgili bölgelerde kişiselleştirilmiş reklamlar için onayınız istenir. iOS cihazlarda Apple Uygulama Takibi Şeffaflığı (ATT) izni sorulur; reddederseniz reklam tanımlayıcınız izleme için kullanılmaz.</p>
+        <h3>1.2. Camera & On-Device AI (Google ML Kit)</h3>
+        <p>The App uses your device camera and offline on-device Google ML Kit libraries (face detection, pose detection, and selfie segmentation) solely for AR gameplay and hit detection.</p>
+        <ul>
+          <li>All camera frames are processed locally in real time on your device's memory and are immediately discarded.</li>
+          <li>No photos, videos, or audio are ever recorded, stored, or uploaded to any server.</li>
+          <li>Detection is used strictly to determine in-game hits; we do not perform facial recognition, identity verification, or biometric profiling.</li>
+        </ul>
 
-      <h3>4. Verilerin Paylaşımı</h3>
-      <p>Kişisel verilerinizi satmıyoruz. Veriler yalnızca ödeme ve reklam sunumu için platform/reklam sağlayıcılarıyla (Google Play, Apple App Store, Google AdMob), yerel Wi-Fi maçı sırasında aynı ağdaki rakip cihazla ve yasal zorunluluk hallerinde yetkili makamlarla paylaşılır.</p>
+        <h3>1.3. Location (GPS) & Local Wi-Fi (LAN)</h3>
+        <ul>
+          <li><strong>Local Wi-Fi / Hotspot:</strong> Multiplayer operates entirely offline over your local Wi-Fi or Hotspot network (UDP room discovery and TCP match messaging). Gameplay data is transmitted only between devices on the same local network.</li>
+          <li><strong>Location Permission:</strong> Required by Android for local Wi-Fi discovery and in-match relative position/orientation sync. The App does not collect location in the background and never sends your location to external servers.</li>
+        </ul>
 
-      <h3>5. Yaş Sınırı ve Çocukların Gizliliği</h3>
-      <p>Uygulama <strong>16 yaş ve üzeri</strong> kullanıcılar içindir (18 yaş altındakiler ebeveyn gözetiminde oynamalıdır). 13 yaşın altındaki çocuklardan bilerek veri toplamıyoruz. Böyle bir durum fark ederseniz <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> adresinden bize ulaşın.</p>
+        <h3>1.4. Motion Sensors & Local Storage</h3>
+        <p>Gyroscope, accelerometer, and compass sensors are used solely to position 360° AR drones in space. Preferences (language, volume, button layout, unlocked items) are stored locally on your device and are permanently deleted when you uninstall the App.</p>
 
-      <h3>6. Uluslararası Gizlilik Haklarınız (KVKK, GDPR, CCPA)</h3>
-      <p>6698 sayılı KVKK (Türkiye), GDPR (AB/Birleşik Krallık) ve CCPA (ABD) kapsamında verilerinize erişme, düzeltme, silme ve kişiselleştirilmiş reklamlardan çıkma haklarına sahipsiniz. Talepleriniz için <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> adresine yazabilirsiniz.</p>
-    </article>
+        <h3>1.5. In-App Purchases</h3>
+        <p>If optional in-app purchases are offered, all transactions are processed exclusively by <strong>Google Play Store</strong> or <strong>Apple App Store</strong>. Your payment or banking details never reach the Developer.</p>
 
-    <!-- TÜRKÇE: HİZMET ŞARTLARI -->
-    <article id="tr-terms" class="card hidden">
-      <h2>Hizmet Şartları</h2>
-      <p class="meta">Yürürlük Tarihi: 18 Aralık 2026 • Geliştirici: Bydml (Özhan Çetin) • Sakarya, Türkiye</p>
+        <h3>1.6. Children's Privacy</h3>
+        <p>We do not knowingly collect personal information from children under 13. Due to real-world camera and physical movement requirements, users under 18 should play only under parental supervision.</p>
 
-      <h3>1. Kabul ve Yaş Sınırı</h3>
-      <p><strong>AR Tactical FPS</strong> uygulamasını indirerek veya kullanarak bu Hizmet Şartlarını ve Gizlilik Politikasını kabul etmiş olursunuz. Uygulamayı kullanmak için en az <strong>16 yaşında</strong> olmalısınız (18 yaş altındakiler için ebeveyn gözetimi gerekir). 13 yaşından küçükler uygulamayı kullanamaz.</p>
+        <h3>1.7. Your Rights (GDPR / CCPA / KVKK)</h3>
+        <p>Because your data stays on your device, you maintain full control. You can revoke camera or location permissions at any time in your device settings or contact us at <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a>.</p>
+      </div>
 
-      <h3>2. Fiziksel Güvenlik, Sağlık ve Risk Kabulü</h3>
-      <ul>
-        <li><strong>Sadece Güvenli Alanlarda Oynayın:</strong> İyi aydınlatılmış, engellerden, merdivenlerden, trafikten, sudan ve kırılgan nesnelerden arındırılmış özel alanlarda oynayın. Sokaklarda, yollarda, otoparklarda veya araç/bisiklet kullanırken kesinlikle oynamayın.</li>
-        <li><strong>Yerinizde Kalın:</strong> Koşmayın, tırmanmayın ve yürüyerek oynamayın. Çevrenize her zaman dikkat edin.</li>
-        <li><strong>Başkalarına Saygı:</strong> Oyundan haberi veya rızası olmayan kişilere asla telefonunuzu doğrultmayın. İzin almadan özel mülklere girmeyin.</li>
-        <li><strong>Sağlık ve Nöbet Uyarısı:</strong> Yanıp sönen ışıklar, titreşim ve 360° dönme hareketleri ışığa duyarlı epilepsi nöbetlerini veya baş dönmesini tetikleyebilir. Rahatsızlık hissederseniz hemen durun.</li>
-      </ul>
-      <p>Yasaların izin verdiği en geniş ölçüde, Geliştirici (Bydml / Özhan Çetin) oyunun kullanımı sırasında oluşabilecek yaralanma, kaza veya mal hasarından sorumlu değildir.</p>
+      <div class="section">
+        <h2>2. Terms of Service</h2>
+        <h3>2.1. License & Restrictions</h3>
+        <p>We grant you a limited, personal, non-transferable, non-commercial license to use the App. You may not reverse engineer, decompile, modify, cheat, or commercially exploit the App.</p>
 
-      <h3>3. Sanal Eşyalar, Satın Alımlar ve Reklamlar</h3>
-      <p>Uygulama içi silahlar, dronlar ve sanal öğeler gerçek para değeri taşımaz, devredilemez ve nakde çevrilemez. Uygulama içi satın alımlar ve iadeler Google Play Store veya Apple App Store politikalarına tabidir.</p>
+        <h3>2.2. Virtual Items & Fictional Content</h3>
+        <p>All weapons, drones, and effects are fictional virtual items with no affiliation to real-world brands. Virtual items have no monetary value and cannot be transferred. Refunds are governed by Google Play or Apple App Store policies.</p>
 
-      <h3>4. Fikri Mülkiyet ve Lisans</h3>
-      <p>Uygulamadaki tüm yazılım, tasarım, ses ve görseller Bydml (Özhan Çetin) veya lisans verenlerine aittir. Tersine mühendislik, hile, kopyalama ve ticari kullanım yasaktır. Oyun içi silahlar tamamen kurgusal/simülasyon amaçlıdır.</p>
+        <h3>2.3. Disclaimer & Limitation of Liability</h3>
+        <p>The App is provided "AS IS" and "AS AVAILABLE" without warranties of any kind. Accuracy depends on device sensors, lighting, and local network conditions. To the fullest extent permitted by law, the Developer shall not be liable for any direct, indirect, incidental, or consequential damages, personal injury, or property damage resulting from your use of the App.</p>
 
-      <h3>5. Apple App Store'a Özgü Şartlar (iOS)</h3>
-      <p>Uygulamayı Apple App Store'dan edindiyseniz; bu şartlar yalnızca sizinle Geliştirici (Özhan Çetin) arasındadır, Apple Inc. taraf değildir ve bakım/destek yükümlülüğü yoktur. Ürün sorumluluğu, yasal uyum ve fikri mülkiyet taleplerinden Geliştirici sorumludur. Apple ve iştirakleri bu şartların üçüncü taraf lehtarlarıdır.</p>
+        <h3>2.4. Apple App Store Terms</h3>
+        <p>If downloaded from the Apple App Store, these Terms are strictly between you and the Developer (Özhan Çetin), not Apple. Apple has no obligation to provide maintenance, support, or warranty for the App.</p>
 
-      <h3>6. Uygulanacak Hukuk</h3>
-      <p>Bu şartlar Türkiye Cumhuriyeti kanunlarına tabidir ve uyuşmazlıklarda Sakarya (Türkiye) Mahkemeleri yetkilidir (tüketicilerin kendi ülkelerindeki zorunlu yasal hakları saklıdır).</p>
-    </article>
-
-    <!-- ENGLISH: PRIVACY POLICY -->
-    <article id="en-privacy" class="card hidden">
-      <h2>Privacy Policy</h2>
-      <p class="meta">Effective Date: December 18, 2026 • Developer: Bydml (Özhan Çetin) • Contact: <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
-      <p>This Privacy Policy explains how <strong>Bydml (Özhan Çetin)</strong> ("Developer", "we") handles information when you use the <strong>AR Tactical FPS</strong> mobile application ("App") via Google Play Store or Apple App Store. By using the App, you agree to this policy.</p>
-
-      <h3>1. Information We Collect and Process</h3>
-      <ul>
-        <li><strong>Camera, Motion, and Sensor Data:</strong> The App uses your device's camera, accelerometer, gyroscope, and compass to position Augmented Reality (AR) drones and detect hits in multiplayer mode. Camera frames and hit detection are processed <strong>strictly on-device (locally)</strong> in real time. No photos, videos, audio, or biometric identifiers (such as facial recognition data) are stored or uploaded to any server.</li>
-        <li><strong>Location and Local Network (Wi-Fi):</strong> In Local Wi-Fi / Hotspot multiplayer mode, location and local IP information are used only while the game is active to discover nearby rooms and synchronize gameplay. We do not collect background location.</li>
-        <li><strong>Game Preferences:</strong> Language, audio/vibration settings, button layout, and unlocked weapons/drones are stored locally on your device.</li>
-        <li><strong>In-App Purchases:</strong> Purchases are processed by Google Play or Apple App Store. We never receive your credit card or banking details.</li>
-        <li><strong>Advertising & Technical Data:</strong> For standard and optional rewarded ads, third-party ad partners (such as Google AdMob) may process device model, OS version, IP address, advertising ID (AAID / IDFA), ad interactions, and crash logs under their own privacy policies.</li>
-      </ul>
-
-      <h3>2. Bystanders in Camera View</h3>
-      <p>During multiplayer hit detection, people appearing in the camera view are processed momentarily on-device only. No images leave your device and no one is identified. Always inform people around you before playing.</p>
-
-      <h3>3. Advertising and Tracking Choices</h3>
-      <p>Rewarded ads are strictly optional. Where required by law (EEA, UK, etc.), consent is requested before personalized ads are shown. On iOS, Apple's App Tracking Transparency (ATT) permission is requested; if declined, your advertising ID is not used for tracking.</p>
-
-      <h3>4. Data Sharing</h3>
-      <p>We do not sell your personal data. Data is shared only with platform/ad providers (Google Play, Apple App Store, Google AdMob) to process payments and serve ads, with your opponent's device over local Wi-Fi during a match, or when required by law.</p>
-
-      <h3>5. Age Requirement and Children's Privacy</h3>
-      <p>The App is intended for users aged <strong>16 and older</strong> (users under 18 should play under parental supervision). We do not knowingly collect personal data from children under 13. If you believe we have collected such data, contact <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a> for immediate deletion.</p>
-
-      <h3>6. Your Privacy Rights (KVKK, GDPR, CCPA)</h3>
-      <p>Depending on your region (Turkey KVKK, EU/UK GDPR, US CCPA/CPRA), you have the right to access, correct, delete your data, or opt out of personalized advertising. Contact us at <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a>.</p>
-    </article>
-
-    <!-- ENGLISH: TERMS OF SERVICE -->
-    <article id="en-terms" class="card hidden">
-      <h2>Terms of Service</h2>
-      <p class="meta">Effective Date: December 18, 2026 • Developer: Bydml (Özhan Çetin) • Sakarya, Türkiye</p>
-
-      <h3>1. Acceptance and Eligibility</h3>
-      <p>By downloading or using <strong>AR Tactical FPS</strong>, you agree to these Terms and our Privacy Policy. You must be at least <strong>16 years old</strong> to use the App (parental supervision is required for users under 18). Users under 13 are not permitted to use the App.</p>
-
-      <h3>2. Physical Safety, Health, and Assumption of Risk</h3>
-      <ul>
-        <li><strong>Play Only in Safe Private Spaces:</strong> Play only in open, well-lit private spaces clear of stairs, traffic, water, and fragile objects. Never play on streets, near roads, in parking lots, or while driving or cycling.</li>
-        <li><strong>Stay Alert:</strong> Do not run, climb, or walk while looking at the screen. Always watch your surroundings.</li>
-        <li><strong>Respect Others:</strong> Never point your device at people who are not participating in the game. Never trespass on private property.</li>
-        <li><strong>Health & Seizure Warning:</strong> Flashing lights, vibration, and 360° turning may trigger photosensitive seizures or dizziness. Consult a doctor if you have a history of seizures or medical conditions, and stop immediately if you feel unwell.</li>
-      </ul>
-      <p>To the maximum extent permitted by law, the Developer (Bydml / Özhan Çetin) is not liable for any physical injury, accident, or property damage arising from your use of the App.</p>
-
-      <h3>3. Virtual Items, Purchases, and Rewarded Ads</h3>
-      <p>Virtual weapons, drones, and items have no real-world monetary value and cannot be transferred or redeemed for cash. Purchases and refunds are governed by Google Play Store or Apple App Store terms.</p>
-
-      <h3>4. Intellectual Property and License</h3>
-      <p>All code, artwork, audio, and trademarks in AR Tactical FPS belong to Bydml (Özhan Çetin) or its licensors. Reverse engineering, cheating, copying, or commercial use is prohibited. In-game weapons are fictional simulations with no affiliation to real-world manufacturers.</p>
-
-      <h3>5. Apple App Store Specific Terms (iOS)</h3>
-      <p>If you obtained the App from the Apple App Store: these Terms are between you and the Developer (Özhan Çetin) only, not Apple Inc. Apple has no obligation to provide maintenance or support, and is not responsible for product liability, legal compliance, or intellectual property claims. Apple and its subsidiaries are third-party beneficiaries of these Terms.</p>
-
-      <h3>6. Governing Law</h3>
-      <p>These Terms are governed by the laws of the Republic of Türkiye, with exclusive jurisdiction in the courts of Sakarya, Türkiye, without limiting mandatory consumer protection rights in your country of residence.</p>
-    </article>
+        <h3>2.5. Changes & Contact</h3>
+        <p>We may update these terms from time to time. The latest version will always be available on this page. For support or legal inquiries:</p>
+        <p><strong>Developer:</strong> Özhan Çetin<br>
+        <strong>Email:</strong> <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a></p>
+      </div>
+    </div>
 
     <footer>
-      © 2026 Bydml (Özhan Çetin) • AR Tactical FPS • <a href="mailto:ozhancetin54@gmail.com">ozhancetin54@gmail.com</a>
+      © 2026 Özhan Çetin — AR Savaş Arenası (AR Tactical FPS)
     </footer>
   </div>
 
   <script>
-    let currentLang = 'tr';
-    let currentTab = 'privacy';
-    function updateView() {
-      ['tr-privacy', 'tr-terms', 'en-privacy', 'en-terms'].forEach(id => {
-        document.getElementById(id).classList.add('hidden');
-      });
-      document.getElementById(`${currentLang}-${currentTab}`).classList.remove('hidden');
-      document.getElementById('lang-tr').classList.toggle('active', currentLang === 'tr');
-      document.getElementById('lang-en').classList.toggle('active', currentLang === 'en');
-      document.getElementById('tab-privacy').classList.toggle('active', currentTab === 'privacy');
-      document.getElementById('tab-terms').classList.toggle('active', currentTab === 'terms');
-      document.getElementById('tab-privacy').textContent = currentLang === 'tr' ? 'Gizlilik Politikası' : 'Privacy Policy';
-      document.getElementById('tab-terms').textContent = currentLang === 'tr' ? 'Hizmet Şartları' : 'Terms of Service';
+    function setLang(lang) {
+      const isTr = lang === 'tr';
+      document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('content-en').classList.toggle('hidden', isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('page-title').textContent = isTr
+        ? 'Gizlilik Politikası, Hizmet Şartları ve Güvenlik Uyarıları'
+        : 'Privacy Policy, Terms of Service & Safety Warnings';
+      document.getElementById('page-meta').textContent = isTr
+        ? 'Geliştirici: Özhan Çetin • Yürürlük Tarihi: 18 Aralık 2026'
+        : 'Developer: Özhan Çetin • Effective Date: December 18, 2026';
     }
-    function setLang(l) { currentLang = l; updateView(); }
-    function setTab(t) { currentTab = t; updateView(); }
   </script>
 </body>
 </html>
